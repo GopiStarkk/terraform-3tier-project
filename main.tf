@@ -17,4 +17,5 @@ module "ec2" {
   target_group_arn = module.alb.target_group_arn
   vpc_id           = module.vpc.vpc_id
   alb_sg           = module.alb.alb_sg_id
+  
 }
